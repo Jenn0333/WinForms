@@ -1,0 +1,16 @@
+C:\Users\Jenn\source\repos\TestWinForms\bin\Debug\net10.0-windows\TestWinForms.exe
+C:\Users\Jenn\source\repos\TestWinForms\bin\Debug\net10.0-windows\TestWinForms.deps.json
+C:\Users\Jenn\source\repos\TestWinForms\bin\Debug\net10.0-windows\TestWinForms.runtimeconfig.json
+C:\Users\Jenn\source\repos\TestWinForms\bin\Debug\net10.0-windows\TestWinForms.dll
+C:\Users\Jenn\source\repos\TestWinForms\bin\Debug\net10.0-windows\TestWinForms.pdb
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.Form1.resources
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.csproj.GenerateResource.cache
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.AssemblyInfoInputs.cache
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.AssemblyInfo.cs
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.dll
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\refint\TestWinForms.dll
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.pdb
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\TestWinForms.genruntimeconfig.cache
+C:\Users\Jenn\source\repos\TestWinForms\obj\Debug\net10.0-windows\ref\TestWinForms.dll
